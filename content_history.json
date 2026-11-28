@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-08-30T22:26:22.125241",
-      "category": "Directions",
-      "num_phrases": 5,
-      "phrases": [
-        "Turn left at the corner, then go straight.",
-        "The subway is near here, so walk two minutes.",
-        "Go past the park, and you’ll see the store.",
-        "Cross the street, then turn right at the light.",
-        "Where is the train station? Please tell me."
-      ]
-    },
-    {
       "timestamp": "2026-08-31T15:53:15.654149",
       "category": "Fashion & Appearance",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "The sky is blue today, so I feel calm.",
         "White walls make my room feel bigger!"
       ]
+    },
+    {
+      "timestamp": "2026-11-28T16:39:54.244669",
+      "category": "Food & Dining",
+      "num_phrases": 5,
+      "phrases": [
+        "No spicy food, please. I can’t handle chili heat.",
+        "Does this have cheese? I need it without cheese.",
+        "Can I have bread and butter before dinner?",
+        "I’ll take it to go. Can I get a box?",
+        "Is there a vegetarian option on the menu?"
+      ]
     }
   ],
   "used_phrases": [
-    "I need a good workout today, like right now.",
-    "I’m sore, so I’m going to stretch gently.",
-    "I can’t breathe, so I need water.",
-    "Can you show me the correct form for squats?",
-    "I warmed up, now it’s time to go hard.",
     "I have a stomachache, and I can’t stop going.",
     "I think I’m getting a cold, my throat feels bad.",
     "My back hurts, so don’t ask me to lift that.",
@@ -4399,6 +4394,11 @@
     "My phone is black, but the case is blue!",
     "That green juice tastes fresh and not too sweet.",
     "The sky is blue today, so I feel calm.",
-    "White walls make my room feel bigger!"
+    "White walls make my room feel bigger!",
+    "No spicy food, please. I can’t handle chili heat.",
+    "Does this have cheese? I need it without cheese.",
+    "Can I have bread and butter before dinner?",
+    "I’ll take it to go. Can I get a box?",
+    "Is there a vegetarian option on the menu?"
   ]
 }
