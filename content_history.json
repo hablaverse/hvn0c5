@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-08-31T15:53:15.654149",
-      "category": "Fashion & Appearance",
-      "num_phrases": 5,
-      "phrases": [
-        "This jacket fits me perfectly, and it looks so cool!",
-        "Your shoes are amazing; where did you get them?",
-        "I need a new outfit for tonight; any ideas?",
-        "This color is flattering on me, I swear!",
-        "Your hair looks so soft and shiny; teach me!"
-      ]
-    },
-    {
       "timestamp": "2026-08-31T23:39:20.663669",
       "category": "Daily Greetings",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I’ll take it to go. Can I get a box?",
         "Is there a vegetarian option on the menu?"
       ]
+    },
+    {
+      "timestamp": "2026-11-29T01:03:38.537303",
+      "category": "Emergency Situations",
+      "num_phrases": 5,
+      "phrases": [
+        "Call 911, please. This is an emergency.",
+        "I need a doctor right now. Please help me!",
+        "Where is the nearest hospital? I need help!",
+        "I’m having trouble breathing. Call an ambulance!",
+        "Stop the bleeding! Press here, please!"
+      ]
     }
   ],
   "used_phrases": [
-    "I have a stomachache, and I can’t stop going.",
-    "I think I’m getting a cold, my throat feels bad.",
-    "My back hurts, so don’t ask me to lift that.",
-    "I need an ice pack for my ankle, please.",
-    "I’m okay, but I’m dizzy, so I’ll sit down.",
     "Your shirt looks amazing, where did you buy it?",
     "I love this color, it matches my shoes perfectly.",
     "Where can I find a good jacket for fall?",
@@ -4399,6 +4394,11 @@
     "Does this have cheese? I need it without cheese.",
     "Can I have bread and butter before dinner?",
     "I’ll take it to go. Can I get a box?",
-    "Is there a vegetarian option on the menu?"
+    "Is there a vegetarian option on the menu?",
+    "Call 911, please. This is an emergency.",
+    "I need a doctor right now. Please help me!",
+    "Where is the nearest hospital? I need help!",
+    "I’m having trouble breathing. Call an ambulance!",
+    "Stop the bleeding! Press here, please!"
   ]
 }
