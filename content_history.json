@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-08-31T23:39:20.663669",
-      "category": "Daily Greetings",
-      "num_phrases": 5,
-      "phrases": [
-        "Good morning! Do you have coffee today?",
-        "Good afternoon! How’s your day going?",
-        "Hi! What’s up today?",
-        "Hey! Did you eat already?",
-        "Thanks! You’re the best today."
-      ]
-    },
-    {
       "timestamp": "2026-09-01T17:38:46.207492",
       "category": "Travel Essentials",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I’m having trouble breathing. Call an ambulance!",
         "Stop the bleeding! Press here, please!"
       ]
+    },
+    {
+      "timestamp": "2026-11-29T16:45:13.879270",
+      "category": "Food & Dining",
+      "num_phrases": 5,
+      "phrases": [
+        "I’ll share the fries, but don’t touch mine.",
+        "I love this sauce; it tastes like my grandma’s.",
+        "No sugar, please. I like my coffee strong.",
+        "I’m full, so I’ll take the rest home.",
+        "Do you have gluten-free options, by any chance?"
+      ]
     }
   ],
   "used_phrases": [
-    "Your shirt looks amazing, where did you buy it?",
-    "I love this color, it matches my shoes perfectly.",
-    "Where can I find a good jacket for fall?",
-    "The fabric feels soft, and it looks super stylish.",
-    "I need a smaller size, this one feels too big.",
     "I’m going to practice today, even for five minutes.",
     "I need help. Where is the grammar explanation?",
     "Can we do a short conversation practice right now?",
@@ -4399,6 +4394,11 @@
     "I need a doctor right now. Please help me!",
     "Where is the nearest hospital? I need help!",
     "I’m having trouble breathing. Call an ambulance!",
-    "Stop the bleeding! Press here, please!"
+    "Stop the bleeding! Press here, please!",
+    "I’ll share the fries, but don’t touch mine.",
+    "I love this sauce; it tastes like my grandma’s.",
+    "No sugar, please. I like my coffee strong.",
+    "I’m full, so I’ll take the rest home.",
+    "Do you have gluten-free options, by any chance?"
   ]
 }
