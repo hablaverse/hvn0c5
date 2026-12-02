@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-01T22:24:59.540423",
-      "category": "Sports & Fitness",
-      "num_phrases": 5,
-      "phrases": [
-        "I’m out of breath; I need water right now.",
-        "I pulled a muscle; can we stop training?",
-        "No excuses—just ten push-ups, right now.",
-        "I’m sore today, but tomorrow I’ll feel better.",
-        "I want to run longer, but I need steady pace."
-      ]
-    },
-    {
       "timestamp": "2026-09-02T05:50:25.217609",
       "category": "Fashion & Appearance",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I can’t hear the lyrics, the music is too loud.",
         "That scene was hilarious, I laughed the whole time."
       ]
+    },
+    {
+      "timestamp": "2026-12-02T05:26:00.591597",
+      "category": "Romantic Phrases",
+      "num_phrases": 5,
+      "phrases": [
+        "I really like you, and I’m not afraid to say it.",
+        "I miss you. Can we talk tonight?",
+        "You make me smile even when my day is bad.",
+        "Let’s go on a date this weekend. Just us two.",
+        "Are you free after work? I’d love to see you."
+      ]
     }
   ],
   "used_phrases": [
-    "I’m bleeding, please call an ambulance right now.",
-    "I think I broke my arm, don’t move me!",
-    "I can’t stop vomiting, I need help immediately.",
-    "I swallowed something, call poison control, please!",
-    "My chest hurts, I might be having a heart problem.",
     "The lights are off, can you turn them on?",
     "My Wi-Fi is slow, can you restart the router?",
     "Is there a kitchen towel, or should I grab one?",
@@ -4399,6 +4394,11 @@
     "That singer’s voice is so powerful and beautiful.",
     "The concert starts at eight, don’t be late, please.",
     "I can’t hear the lyrics, the music is too loud.",
-    "That scene was hilarious, I laughed the whole time."
+    "That scene was hilarious, I laughed the whole time.",
+    "I really like you, and I’m not afraid to say it.",
+    "I miss you. Can we talk tonight?",
+    "You make me smile even when my day is bad.",
+    "Let’s go on a date this weekend. Just us two.",
+    "Are you free after work? I’d love to see you."
   ]
 }
