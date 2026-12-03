@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-02T05:50:25.217609",
-      "category": "Fashion & Appearance",
-      "num_phrases": 5,
-      "phrases": [
-        "Is this shirt too tight, or am I imagining it?",
-        "My jeans are comfy, but the waistband feels weird today.",
-        "I want a different color; this one feels boring.",
-        "This hat makes me look cooler, right?",
-        "Do you know where I can buy this dress?"
-      ]
-    },
-    {
       "timestamp": "2026-09-02T12:36:01.224486",
       "category": "Food & Dining",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "Let’s go on a date this weekend. Just us two.",
         "Are you free after work? I’d love to see you."
       ]
+    },
+    {
+      "timestamp": "2026-12-03T09:51:33.381377",
+      "category": "House & Home",
+      "num_phrases": 5,
+      "phrases": [
+        "My keys are in the living room.",
+        "Turn on the lights, please. It’s so dark.",
+        "The Wi-Fi password is on the kitchen wall.",
+        "I’m moving soon, so I need boxes.",
+        "How much is rent for a one-bedroom here?"
+      ]
     }
   ],
   "used_phrases": [
-    "The lights are off, can you turn them on?",
-    "My Wi-Fi is slow, can you restart the router?",
-    "Is there a kitchen towel, or should I grab one?",
-    "Don’t slam the door, it scares my cat!",
-    "The bathroom mirror is foggy, how do I clean it?",
     "I’m running late, can we meet in ten minutes?",
     "What’s the Wi-Fi password? Mine doesn’t work.",
     "I’ll take this one, it looks perfect for me.",
@@ -4399,6 +4394,11 @@
     "I miss you. Can we talk tonight?",
     "You make me smile even when my day is bad.",
     "Let’s go on a date this weekend. Just us two.",
-    "Are you free after work? I’d love to see you."
+    "Are you free after work? I’d love to see you.",
+    "My keys are in the living room.",
+    "Turn on the lights, please. It’s so dark.",
+    "The Wi-Fi password is on the kitchen wall.",
+    "I’m moving soon, so I need boxes.",
+    "How much is rent for a one-bedroom here?"
   ]
 }
