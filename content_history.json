@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-02T17:43:14.731785",
-      "category": "Directions",
-      "num_phrases": 5,
-      "phrases": [
-        "How do I get to the nearest subway station?",
-        "Is this the way to the museum? Tell me quickly.",
-        "Is there a bus stop near this street?",
-        "Which train goes to the airport, please?",
-        "How much is it from here to the beach?"
-      ]
-    },
-    {
       "timestamp": "2026-09-02T22:24:25.075305",
       "category": "Shopping",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I feel jealous, but I don’t want to fight.",
         "I’m proud of you, and you deserve it."
       ]
+    },
+    {
+      "timestamp": "2026-12-04T21:49:53.377813",
+      "category": "House & Home",
+      "num_phrases": 5,
+      "phrases": [
+        "The kitchen faucet leaks, can you fix it today?",
+        "I can’t find the trash bags anywhere.",
+        "The shower is freezing; the water won’t get warm.",
+        "Is there a window that opens in this room?",
+        "Please close the door; the cold air comes in."
+      ]
     }
   ],
   "used_phrases": [
-    "Go straight for two blocks, then stop.",
-    "Come in, the door is open.",
-    "Please speak slowly, I’m learning Spanish.",
-    "Don’t worry, I understand a little.",
-    "Show me this on your phone, please.",
     "I can’t log in, my password is wrong again.",
     "My phone is at 2%, so plug it in, please.",
     "Turn off Bluetooth, it keeps reconnecting to everything.",
@@ -4399,6 +4394,11 @@
     "I’m happy today, and I want to share it.",
     "I’m tired, but your voice makes me feel better.",
     "I feel jealous, but I don’t want to fight.",
-    "I’m proud of you, and you deserve it."
+    "I’m proud of you, and you deserve it.",
+    "The kitchen faucet leaks, can you fix it today?",
+    "I can’t find the trash bags anywhere.",
+    "The shower is freezing; the water won’t get warm.",
+    "Is there a window that opens in this room?",
+    "Please close the door; the cold air comes in."
   ]
 }
