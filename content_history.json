@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-03T12:38:29.423801",
-      "category": "House & Home",
-      "num_phrases": 5,
-      "phrases": [
-        "The coffee table is too far, move it closer.",
-        "Please turn off the lights; they waste so much power.",
-        "This shower is cold, can you warm it up?",
-        "The Wi‑Fi is weak; please bring the router closer.",
-        "Don’t slam the door, my ears are right here."
-      ]
-    },
-    {
       "timestamp": "2026-09-03T17:33:28.253153",
       "category": "Money & Finance",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I can’t catch my breath, so I’m slowing down.",
         "I burned calories, so now I deserve the snack."
       ]
+    },
+    {
+      "timestamp": "2026-12-06T01:30:51.034642",
+      "category": "Work & Business",
+      "num_phrases": 5,
+      "phrases": [
+        "Let’s hop on a quick call and sort this out.",
+        "I’ll review it now and send feedback by noon.",
+        "Do you have a meeting room I can use?",
+        "I’m good with the plan, but the timeline worries me.",
+        "Can we talk about budget before we commit?"
+      ]
     }
   ],
   "used_phrases": [
-    "I love hiking, and I want to try local trails.",
-    "I’m learning Spanish, so I practice with street musicians.",
-    "Tonight I’m cooking tacos, and I need salsa tips.",
-    "Let’s go to a bookshop and pick something fun.",
-    "I like drawing, so can you teach me one easy trick?",
     "It's raining again, so I brought my umbrella.",
     "It's windy, and my hat keeps flying away.",
     "I can't go out, it's too cold for me.",
@@ -4399,6 +4394,11 @@
     "No pain, no gain, but I’m drinking water!",
     "How many reps should I do? My arms are drama queens.",
     "I can’t catch my breath, so I’m slowing down.",
-    "I burned calories, so now I deserve the snack."
+    "I burned calories, so now I deserve the snack.",
+    "Let’s hop on a quick call and sort this out.",
+    "I’ll review it now and send feedback by noon.",
+    "Do you have a meeting room I can use?",
+    "I’m good with the plan, but the timeline worries me.",
+    "Can we talk about budget before we commit?"
   ]
 }
