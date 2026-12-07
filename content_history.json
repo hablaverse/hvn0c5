@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-03T22:20:25.977798",
-      "category": "Education & Learning",
-      "num_phrases": 5,
-      "phrases": [
-        "Do you have an example sentence for this?",
-        "I want to practice Spanish, not English.",
-        "Is this correct? I want to speak well.",
-        "Where can I learn Spanish online?",
-        "I need this translated into Spanish, please."
-      ]
-    },
-    {
       "timestamp": "2026-09-04T06:57:15.184234",
       "category": "Hobbies & Activities",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "Where do you keep the spare keys?",
         "I’m cooking, so please keep the music low."
       ]
+    },
+    {
+      "timestamp": "2026-12-07T01:45:45.214065",
+      "category": "Hobbies & Activities",
+      "num_phrases": 5,
+      "phrases": [
+        "I love painting on weekends, it relaxes my brain.",
+        "I take photos of street art, it feels like treasure.",
+        "I play soccer after work, and I forget everything.",
+        "I’m learning salsa dancing, and my feet are surprised.",
+        "I go hiking early, because the air is amazing."
+      ]
     }
   ],
   "used_phrases": [
-    "Where is the bathroom, please? I’m dying of curiosity.",
-    "How do you say this? Teach me, I love challenges.",
-    "I want to order tacos, not boring food, please.",
-    "I’m looking for a place to study tonight with you.",
-    "Can you help me? I promise I’ll try fast.",
     "It's sunny today, so let's go for a walk.",
     "It's cloudy, so bring a jacket just in case.",
     "It might rain, so I’ll take an umbrella.",
@@ -4399,6 +4394,11 @@
     "The power keeps going out, I need it fixed.",
     "This room is too hot, can I turn on AC?",
     "Where do you keep the spare keys?",
-    "I’m cooking, so please keep the music low."
+    "I’m cooking, so please keep the music low.",
+    "I love painting on weekends, it relaxes my brain.",
+    "I take photos of street art, it feels like treasure.",
+    "I play soccer after work, and I forget everything.",
+    "I’m learning salsa dancing, and my feet are surprised.",
+    "I go hiking early, because the air is amazing."
   ]
 }
