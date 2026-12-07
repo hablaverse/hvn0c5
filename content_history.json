@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-04T06:57:15.184234",
-      "category": "Hobbies & Activities",
-      "num_phrases": 5,
-      "phrases": [
-        "I go running every morning, even when it’s raining.",
-        "I paint landscapes, and my friends hang them on the wall.",
-        "I love cooking pasta, and I never burn it anymore.",
-        "I play soccer on weekends, and I’m always cheering.",
-        "I read mystery books, and I stay up late."
-      ]
-    },
-    {
       "timestamp": "2026-09-04T12:32:39.142339",
       "category": "Music & Entertainment",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I’m learning salsa dancing, and my feet are surprised.",
         "I go hiking early, because the air is amazing."
       ]
+    },
+    {
+      "timestamp": "2026-12-07T21:27:50.589590",
+      "category": "Family & Relationships",
+      "num_phrases": 5,
+      "phrases": [
+        "I miss you, but I’m busy with family tonight.",
+        "Tell my mom I’ll call her after dinner, please.",
+        "My dad always gives the best advice, seriously.",
+        "I’m not mad, I’m just tired from work.",
+        "Please don’t fight, we can talk calmly after."
+      ]
     }
   ],
   "used_phrases": [
-    "It's sunny today, so let's go for a walk.",
-    "It's cloudy, so bring a jacket just in case.",
-    "It might rain, so I’ll take an umbrella.",
-    "The wind is strong, and my hair is going crazy.",
-    "It’s freezing, so I’m staying inside today.",
     "You look amazing tonight, and I love your smile.",
     "Can I kiss you, just for a moment?",
     "I think about you when I’m not with you.",
@@ -4399,6 +4394,11 @@
     "I take photos of street art, it feels like treasure.",
     "I play soccer after work, and I forget everything.",
     "I’m learning salsa dancing, and my feet are surprised.",
-    "I go hiking early, because the air is amazing."
+    "I go hiking early, because the air is amazing.",
+    "I miss you, but I’m busy with family tonight.",
+    "Tell my mom I’ll call her after dinner, please.",
+    "My dad always gives the best advice, seriously.",
+    "I’m not mad, I’m just tired from work.",
+    "Please don’t fight, we can talk calmly after."
   ]
 }
