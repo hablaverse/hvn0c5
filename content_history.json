@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-04T12:32:39.142339",
-      "category": "Music & Entertainment",
-      "num_phrases": 5,
-      "phrases": [
-        "The concert was amazing, and the crowd was crazy.",
-        "I love this movie, but I need tissues, seriously.",
-        "What song is playing right now in this place?",
-        "This playlist is perfect for cleaning the apartment.",
-        "Can I buy tickets for tomorrow’s show, please?"
-      ]
-    },
-    {
       "timestamp": "2026-09-04T17:23:54.832670",
       "category": "Common Phrases",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I’m not mad, I’m just tired from work.",
         "Please don’t fight, we can talk calmly after."
       ]
+    },
+    {
+      "timestamp": "2026-12-08T20:02:44.922993",
+      "category": "Family & Relationships",
+      "num_phrases": 5,
+      "phrases": [
+        "Can you watch my kid for an hour, please?",
+        "Dad, can we eat before the movie starts?",
+        "I miss you, but I’m not ready to talk yet.",
+        "Let’s do Sunday lunch together, no excuses.",
+        "My brother always steals my fries, seriously."
+      ]
     }
   ],
   "used_phrases": [
-    "You look amazing tonight, and I love your smile.",
-    "Can I kiss you, just for a moment?",
-    "I think about you when I’m not with you.",
-    "I want to hold your hand right now.",
-    "You make me smile, even when I’m stressed.",
     "I need new sneakers because mine are falling apart.",
     "My legs feel heavy after the gym class.",
     "I always stretch first, or I feel sore later.",
@@ -4399,6 +4394,11 @@
     "Tell my mom I’ll call her after dinner, please.",
     "My dad always gives the best advice, seriously.",
     "I’m not mad, I’m just tired from work.",
-    "Please don’t fight, we can talk calmly after."
+    "Please don’t fight, we can talk calmly after.",
+    "Can you watch my kid for an hour, please?",
+    "Dad, can we eat before the movie starts?",
+    "I miss you, but I’m not ready to talk yet.",
+    "Let’s do Sunday lunch together, no excuses.",
+    "My brother always steals my fries, seriously."
   ]
 }
