@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-04T17:23:54.832670",
-      "category": "Common Phrases",
-      "num_phrases": 5,
-      "phrases": [
-        "I’m hungry, but I don’t know what to eat.",
-        "I’m thirsty! Can I get a cold drink, please?",
-        "I’m lost, and my phone battery is at zero.",
-        "I don’t speak Spanish yet, so be patient with me.",
-        "Sorry, I’m late. The bus just left without me!"
-      ]
-    },
-    {
       "timestamp": "2026-09-04T22:10:06.743419",
       "category": "Technology & Internet",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "Let’s do Sunday lunch together, no excuses.",
         "My brother always steals my fries, seriously."
       ]
+    },
+    {
+      "timestamp": "2026-12-09T23:07:10.818306",
+      "category": "Common Phrases",
+      "num_phrases": 5,
+      "phrases": [
+        "What’s your name? I’m new here.",
+        "I don’t understand. Can you speak slower, please?",
+        "Do you have water? I’m thirsty.",
+        "I’m hungry. Let’s find something to eat.",
+        "I like this song! Can we play it again?"
+      ]
     }
   ],
   "used_phrases": [
-    "I need new sneakers because mine are falling apart.",
-    "My legs feel heavy after the gym class.",
-    "I always stretch first, or I feel sore later.",
-    "This workout is harder than I expected today.",
-    "Can I drink water between sets, please?",
     "Do you like this song, or is it just noise?",
     "I love the singer’s voice, it sounds so real.",
     "What’s the name of the band in this video?",
@@ -4399,6 +4394,11 @@
     "Dad, can we eat before the movie starts?",
     "I miss you, but I’m not ready to talk yet.",
     "Let’s do Sunday lunch together, no excuses.",
-    "My brother always steals my fries, seriously."
+    "My brother always steals my fries, seriously.",
+    "What’s your name? I’m new here.",
+    "I don’t understand. Can you speak slower, please?",
+    "Do you have water? I’m thirsty.",
+    "I’m hungry. Let’s find something to eat.",
+    "I like this song! Can we play it again?"
   ]
 }
