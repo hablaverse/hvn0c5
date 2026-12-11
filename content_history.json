@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-04T22:10:06.743419",
-      "category": "Technology & Internet",
-      "num_phrases": 5,
-      "phrases": [
-        "My Wi-Fi says it’s connected, but nothing loads.",
-        "My password is correct, so why does it reject me?",
-        "I clicked it, and now my screen is frozen!",
-        "The video won't play; it just keeps buffering.",
-        "I turned off Wi-Fi, but my phone still uses it."
-      ]
-    },
-    {
       "timestamp": "2026-09-05T11:40:52.037643",
       "category": "Music & Entertainment",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I’m hungry. Let’s find something to eat.",
         "I like this song! Can we play it again?"
       ]
+    },
+    {
+      "timestamp": "2026-12-11T01:09:22.120872",
+      "category": "Romantic Phrases",
+      "num_phrases": 5,
+      "phrases": [
+        "You look amazing tonight, and I’m trying not to stare.",
+        "I like you a lot, and I want to see you.",
+        "Can I hold your hand? My heart says yes.",
+        "That was cute, and now I’m smiling like an idiot.",
+        "I miss you already, and we just said hello."
+      ]
     }
   ],
   "used_phrases": [
-    "Do you like this song, or is it just noise?",
-    "I love the singer’s voice, it sounds so real.",
-    "What’s the name of the band in this video?",
-    "Turn it up, this beat is getting me moving!",
-    "I’m obsessed with that movie, I’ve watched it twice.",
     "I need batteries for the remote, not new furniture.",
     "My smoke alarm is beeping again, and I’m panicking.",
     "Where do you keep the keys when you’re home?",
@@ -4399,6 +4394,11 @@
     "I don’t understand. Can you speak slower, please?",
     "Do you have water? I’m thirsty.",
     "I’m hungry. Let’s find something to eat.",
-    "I like this song! Can we play it again?"
+    "I like this song! Can we play it again?",
+    "You look amazing tonight, and I’m trying not to stare.",
+    "I like you a lot, and I want to see you.",
+    "Can I hold your hand? My heart says yes.",
+    "That was cute, and now I’m smiling like an idiot.",
+    "I miss you already, and we just said hello."
   ]
 }
