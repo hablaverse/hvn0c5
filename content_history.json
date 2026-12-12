@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-05T11:40:52.037643",
-      "category": "Music & Entertainment",
-      "num_phrases": 5,
-      "phrases": [
-        "I just bought tickets, and my heart is racing.",
-        "Who is the singer, because his voice is perfect.",
-        "That movie ending was wild and I can't stop thinking.",
-        "The actor looks familiar, like I’ve seen him before.",
-        "I need subtitles, because I miss too many words."
-      ]
-    },
-    {
       "timestamp": "2026-09-05T16:34:42.140841",
       "category": "House & Home",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "That was cute, and now I’m smiling like an idiot.",
         "I miss you already, and we just said hello."
       ]
+    },
+    {
+      "timestamp": "2026-12-12T01:12:14.324390",
+      "category": "Daily Greetings",
+      "num_phrases": 5,
+      "phrases": [
+        "Hi! How’s it going today? I hope you’re doing great.",
+        "Good morning! Did you sleep well, or are you surviving on coffee?",
+        "Good afternoon! What’s new today, and be honest, please?",
+        "Good evening! I’m ready for chill vibes. How about you?",
+        "Hey! How are you doing? Don’t say “fine” if it’s not true."
+      ]
     }
   ],
   "used_phrases": [
-    "I need batteries for the remote, not new furniture.",
-    "My smoke alarm is beeping again, and I’m panicking.",
-    "Where do you keep the keys when you’re home?",
-    "I don’t want candles; I want real light today.",
-    "The bed feels lumpy, so I need a new mattress.",
     "Can you repeat that, please? I missed it.",
     "I know a little Spanish, but I need practice.",
     "How do I say “thank you” in Spanish?",
@@ -4399,6 +4394,11 @@
     "I like you a lot, and I want to see you.",
     "Can I hold your hand? My heart says yes.",
     "That was cute, and now I’m smiling like an idiot.",
-    "I miss you already, and we just said hello."
+    "I miss you already, and we just said hello.",
+    "Hi! How’s it going today? I hope you’re doing great.",
+    "Good morning! Did you sleep well, or are you surviving on coffee?",
+    "Good afternoon! What’s new today, and be honest, please?",
+    "Good evening! I’m ready for chill vibes. How about you?",
+    "Hey! How are you doing? Don’t say “fine” if it’s not true."
   ]
 }
