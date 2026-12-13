@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-05T21:56:51.184372",
-      "category": "Technology & Internet",
-      "num_phrases": 5,
-      "phrases": [
-        "My phone is on airplane mode, and it won't connect.",
-        "This app keeps crashing, so I need another option.",
-        "I forgot my password again, and now I'm locked out.",
-        "My video says loading, but it never finishes.",
-        "I turned on dark mode, and my eyes feel better."
-      ]
-    },
-    {
       "timestamp": "2026-09-06T11:59:22.582971",
       "category": "Technology & Internet",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I want to pay by card, please.",
         "Can I get a receipt? I need it for returns."
       ]
+    },
+    {
+      "timestamp": "2026-12-13T23:30:52.325908",
+      "category": "Family & Relationships",
+      "num_phrases": 5,
+      "phrases": [
+        "My mom says hi, and I say it too.",
+        "My dad is strict, but he means love.",
+        "I’m calling my sister, because she always helps.",
+        "Bro, please tell me the truth about today.",
+        "I told my family I’m coming for dinner."
+      ]
     }
   ],
   "used_phrases": [
-    "My house is freezing, can I turn on the heat?",
-    "The couch smells weird, did you clean it recently?",
-    "I spilled coffee on the floor, please bring a mop.",
-    "Where is the trash can, I need to throw this away.",
-    "Please turn off the lights; it’s bright in here.",
     "You make me smile so fast, it’s unfair.",
     "I like your vibe, and I want more tonight.",
     "Don’t worry, I’ll text you after this.",
@@ -4399,6 +4394,11 @@
     "Can I try it on? I need to see it.",
     "Do you have it in black? Black goes with everything.",
     "I want to pay by card, please.",
-    "Can I get a receipt? I need it for returns."
+    "Can I get a receipt? I need it for returns.",
+    "My mom says hi, and I say it too.",
+    "My dad is strict, but he means love.",
+    "I’m calling my sister, because she always helps.",
+    "Bro, please tell me the truth about today.",
+    "I told my family I’m coming for dinner."
   ]
 }
