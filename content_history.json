@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-06T16:44:33.193943",
-      "category": "Weather",
-      "num_phrases": 5,
-      "phrases": [
-        "It’s going to rain today, so bring an umbrella, please.",
-        "Wow, the weather is hot today. I can’t stand it.",
-        "It’s cloudy, so I hope it doesn’t rain.",
-        "Is it going to storm? I hate loud thunder.",
-        "The sun is out. Let’s go for a walk!"
-      ]
-    },
-    {
       "timestamp": "2026-09-06T21:58:34.893239",
       "category": "Numbers & Time",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "Owls sleep during the day, but I love their eyes.",
         "I want a turtle, because it’s quiet and easy."
       ]
+    },
+    {
+      "timestamp": "2026-12-16T18:40:55.933339",
+      "category": "Money & Finance",
+      "num_phrases": 5,
+      "phrases": [
+        "I don’t have cash, can I pay by card here?",
+        "The price is too high, can you lower it a bit?",
+        "I’m on a budget, so I can’t buy that today.",
+        "Is this the final price, or will you add fees?",
+        "Wait, I think I got charged twice, please check."
+      ]
     }
   ],
   "used_phrases": [
-    "My phone is at ten percent, can we find Wi-Fi?",
-    "The video won’t load, is your internet slow too?",
-    "Please turn on airplane mode, it will help my signal.",
-    "Where is the charging cable, my battery is dying!",
-    "I sent it, but it says message not delivered.",
     "I’m down to grab tacos after class, let’s go.",
     "That’s awesome, I love it, no cap.",
     "Don’t worry, it’s all good, we’re fine.",
@@ -4399,6 +4394,11 @@
     "I’m afraid of spiders, so I run fast indoors.",
     "Horses are huge, but they look super calm.",
     "Owls sleep during the day, but I love their eyes.",
-    "I want a turtle, because it’s quiet and easy."
+    "I want a turtle, because it’s quiet and easy.",
+    "I don’t have cash, can I pay by card here?",
+    "The price is too high, can you lower it a bit?",
+    "I’m on a budget, so I can’t buy that today.",
+    "Is this the final price, or will you add fees?",
+    "Wait, I think I got charged twice, please check."
   ]
 }
