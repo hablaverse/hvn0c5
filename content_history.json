@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-07T18:42:41.717850",
-      "category": "Health & Body",
-      "num_phrases": 5,
-      "phrases": [
-        "My stomach hurts after spicy tacos, I need a break.",
-        "I’m allergic to peanuts, so I avoid any snacks.",
-        "I feel dizzy, can we sit down for a minute?",
-        "I have a headache, and light is making it worse.",
-        "I need water, not sweet drinks, please."
-      ]
-    },
-    {
       "timestamp": "2026-09-07T22:32:26.576649",
       "category": "Daily Greetings",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I forgot my password. Can you reset it for me?",
         "Is there free Wi-Fi here? Tell me the spot!"
       ]
+    },
+    {
+      "timestamp": "2026-12-17T23:22:14.994123",
+      "category": "Money & Finance",
+      "num_phrases": 5,
+      "phrases": [
+        "I spend money fast, so I track every coffee.",
+        "I’m looking for the best exchange rate today.",
+        "Can you split the bill, please? I’ll pay my part.",
+        "This tax feels weird, but I’ll check it.",
+        "I need a receipt for my records, please."
+      ]
     }
   ],
   "used_phrases": [
-    "My mom calls me all the time, and I love it.",
-    "My dad says I can do it, and I believe him.",
-    "My sister always steals my hoodie, and I don’t mind.",
-    "Are we meeting my family today, or later?",
-    "My boyfriend helps me, and it melts my heart.",
     "I practice Spanish every day, even five minutes.",
     "I don’t understand, can you repeat that?",
     "I learn faster with short videos and subtitles.",
@@ -4399,6 +4394,11 @@
     "My phone has no service, how can I fix it?",
     "Can you help me connect to the Wi-Fi?",
     "I forgot my password. Can you reset it for me?",
-    "Is there free Wi-Fi here? Tell me the spot!"
+    "Is there free Wi-Fi here? Tell me the spot!",
+    "I spend money fast, so I track every coffee.",
+    "I’m looking for the best exchange rate today.",
+    "Can you split the bill, please? I’ll pay my part.",
+    "This tax feels weird, but I’ll check it.",
+    "I need a receipt for my records, please."
   ]
 }
