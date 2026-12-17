@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-07T14:00:51.399913",
-      "category": "Food & Dining",
-      "num_phrases": 5,
-      "phrases": [
-        "I want water, not soda.",
-        "How spicy is this? I can handle mild.",
-        "No cheese, please. I really can’t eat it.",
-        "What’s popular here? I want the best dish.",
-        "I’m vegetarian. Do you have veggie options?"
-      ]
-    },
-    {
       "timestamp": "2026-09-07T18:42:41.717850",
       "category": "Health & Body",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "Go to the corner, then look for the blue door.",
         "The place is behind the park, not near the mall."
       ]
+    },
+    {
+      "timestamp": "2026-12-17T14:53:57.742994",
+      "category": "Technology & Internet",
+      "num_phrases": 5,
+      "phrases": [
+        "What’s the Wi-Fi password? I need internet now.",
+        "My phone has no service, how can I fix it?",
+        "Can you help me connect to the Wi-Fi?",
+        "I forgot my password. Can you reset it for me?",
+        "Is there free Wi-Fi here? Tell me the spot!"
+      ]
     }
   ],
   "used_phrases": [
-    "Is this spicy, or is it mild?",
-    "What do you recommend for a first time?",
-    "I’m allergic to peanuts, just so you know.",
-    "Can I get water, no ice, please?",
-    "How much is this, and is service included?",
     "My mom calls me all the time, and I love it.",
     "My dad says I can do it, and I believe him.",
     "My sister always steals my hoodie, and I don’t mind.",
@@ -4399,6 +4394,11 @@
     "Take the second road and keep going.",
     "Cross the street and go past the coffee shop.",
     "Go to the corner, then look for the blue door.",
-    "The place is behind the park, not near the mall."
+    "The place is behind the park, not near the mall.",
+    "What’s the Wi-Fi password? I need internet now.",
+    "My phone has no service, how can I fix it?",
+    "Can you help me connect to the Wi-Fi?",
+    "I forgot my password. Can you reset it for me?",
+    "Is there free Wi-Fi here? Tell me the spot!"
   ]
 }
