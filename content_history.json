@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-06T21:58:34.893239",
-      "category": "Numbers & Time",
-      "num_phrases": 5,
-      "phrases": [
-        "I’m 25 years old, so call me in the evening.",
-        "My bus leaves at 7:30, don’t be late!",
-        "It’s 3 o’clock right now, I’m on my way.",
-        "I have two tickets, so we can enter together.",
-        "Give me 5 minutes, I’ll be ready fast."
-      ]
-    },
-    {
       "timestamp": "2026-09-07T14:00:51.399913",
       "category": "Food & Dining",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "Is this the final price, or will you add fees?",
         "Wait, I think I got charged twice, please check."
       ]
+    },
+    {
+      "timestamp": "2026-12-17T01:18:26.301999",
+      "category": "Directions",
+      "num_phrases": 5,
+      "phrases": [
+        "Turn left here, then walk two blocks.",
+        "Take the second road and keep going.",
+        "Cross the street and go past the coffee shop.",
+        "Go to the corner, then look for the blue door.",
+        "The place is behind the park, not near the mall."
+      ]
     }
   ],
   "used_phrases": [
-    "I’m down to grab tacos after class, let’s go.",
-    "That’s awesome, I love it, no cap.",
-    "Don’t worry, it’s all good, we’re fine.",
-    "This place is packed, it’s crazy right now.",
-    "I’m hungry, I need food, like now.",
     "Is this spicy, or is it mild?",
     "What do you recommend for a first time?",
     "I’m allergic to peanuts, just so you know.",
@@ -4399,6 +4394,11 @@
     "The price is too high, can you lower it a bit?",
     "I’m on a budget, so I can’t buy that today.",
     "Is this the final price, or will you add fees?",
-    "Wait, I think I got charged twice, please check."
+    "Wait, I think I got charged twice, please check.",
+    "Turn left here, then walk two blocks.",
+    "Take the second road and keep going.",
+    "Cross the street and go past the coffee shop.",
+    "Go to the corner, then look for the blue door.",
+    "The place is behind the park, not near the mall."
   ]
 }
