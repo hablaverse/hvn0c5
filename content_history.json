@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-08T12:39:52.675133",
-      "category": "Work & Business",
-      "num_phrases": 5,
-      "phrases": [
-        "I can’t access the system right now. What should I do?",
-        "Thanks for your help. I really appreciate it.",
-        "Could you repeat that, please? I missed one part.",
-        "We need this ready by Friday. Can we do it?",
-        "The budget is tight, so we must cut costs."
-      ]
-    },
-    {
       "timestamp": "2026-09-08T17:46:47.796155",
       "category": "Emotions & Feelings",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "Walk back one block, because I passed it.",
         "Stand here, and wait for me for two minutes."
       ]
+    },
+    {
+      "timestamp": "2026-12-18T23:22:40.580333",
+      "category": "Food & Dining",
+      "num_phrases": 5,
+      "phrases": [
+        "Do you have vegan options, like veggie burgers?",
+        "I want it spicy, not too hot, just right.",
+        "No onions, please. I hate that strong taste.",
+        "This is delicious, I’m going to order it again.",
+        "Can I have the menu, please, I’m ready to choose?"
+      ]
     }
   ],
   "used_phrases": [
-    "I’m lost, I need to find my way.",
-    "I’m bleeding, please help me right away.",
-    "Is anyone hurt? Please call for help!",
-    "I can’t breathe, I need air!",
-    "Don’t touch me, I might be injured.",
     "I feel nervous before big meetings.",
     "I’m super happy you texted me first.",
     "I’m annoyed because my phone keeps buzzing.",
@@ -4399,6 +4394,11 @@
     "Go straight ahead, and then stop at the light.",
     "Turn right at the next street, not left, okay?",
     "Walk back one block, because I passed it.",
-    "Stand here, and wait for me for two minutes."
+    "Stand here, and wait for me for two minutes.",
+    "Do you have vegan options, like veggie burgers?",
+    "I want it spicy, not too hot, just right.",
+    "No onions, please. I hate that strong taste.",
+    "This is delicious, I’m going to order it again.",
+    "Can I have the menu, please, I’m ready to choose?"
   ]
 }
