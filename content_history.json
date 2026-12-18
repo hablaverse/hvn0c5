@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-07T22:32:26.576649",
-      "category": "Daily Greetings",
-      "num_phrases": 5,
-      "phrases": [
-        "Hello! How are you doing today, really?",
-        "Hey, what’s up? I’m happy to see you!",
-        "Good evening! Did you have a great day?",
-        "Nice to meet you! Where are you from?",
-        "Thank you! You’re really kind today."
-      ]
-    },
-    {
       "timestamp": "2026-09-08T12:39:52.675133",
       "category": "Work & Business",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "This tax feels weird, but I’ll check it.",
         "I need a receipt for my records, please."
       ]
+    },
+    {
+      "timestamp": "2026-12-18T14:43:23.201048",
+      "category": "Directions",
+      "num_phrases": 5,
+      "phrases": [
+        "How do I get there? Please tell me the easiest way.",
+        "Go straight ahead, and then stop at the light.",
+        "Turn right at the next street, not left, okay?",
+        "Walk back one block, because I passed it.",
+        "Stand here, and wait for me for two minutes."
+      ]
     }
   ],
   "used_phrases": [
-    "I practice Spanish every day, even five minutes.",
-    "I don’t understand, can you repeat that?",
-    "I learn faster with short videos and subtitles.",
-    "Today I’ll learn three new Spanish words.",
-    "I speak slowly, so you can understand me.",
     "I’m lost, I need to find my way.",
     "I’m bleeding, please help me right away.",
     "Is anyone hurt? Please call for help!",
@@ -4399,6 +4394,11 @@
     "I’m looking for the best exchange rate today.",
     "Can you split the bill, please? I’ll pay my part.",
     "This tax feels weird, but I’ll check it.",
-    "I need a receipt for my records, please."
+    "I need a receipt for my records, please.",
+    "How do I get there? Please tell me the easiest way.",
+    "Go straight ahead, and then stop at the light.",
+    "Turn right at the next street, not left, okay?",
+    "Walk back one block, because I passed it.",
+    "Stand here, and wait for me for two minutes."
   ]
 }
