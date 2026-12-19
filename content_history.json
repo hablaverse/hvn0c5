@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-08T17:46:47.796155",
-      "category": "Emotions & Feelings",
-      "num_phrases": 5,
-      "phrases": [
-        "I’m nervous, but I’ll try anyway.",
-        "I feel proud when I do it by myself.",
-        "I’m excited to start, even if it’s scary.",
-        "I’m scared of heights, so I avoid balconies.",
-        "I’m calm now, so let’s talk."
-      ]
-    },
-    {
       "timestamp": "2026-09-08T22:24:07.181336",
       "category": "Emotions & Feelings",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "This is delicious, I’m going to order it again.",
         "Can I have the menu, please, I’m ready to choose?"
       ]
+    },
+    {
+      "timestamp": "2026-12-19T13:53:07.037824",
+      "category": "Music & Entertainment",
+      "num_phrases": 5,
+      "phrases": [
+        "The concert starts at eight, so come early for seats.",
+        "This song makes me feel happy, not sad, somehow.",
+        "I love the chorus because it’s easy to sing.",
+        "I’m going to the show tonight, and I’m super excited.",
+        "The DJ played my favorite song, and I screamed."
+      ]
     }
   ],
   "used_phrases": [
-    "I feel nervous before big meetings.",
-    "I’m super happy you texted me first.",
-    "I’m annoyed because my phone keeps buzzing.",
-    "I feel calm when I walk alone at night.",
-    "I’m tired, but I still want to hang out.",
     "I like you a lot, and I wanted to say it.",
     "Can I steal you for coffee after dinner?",
     "Let’s cancel plans and stay together tonight.",
@@ -4399,6 +4394,11 @@
     "I want it spicy, not too hot, just right.",
     "No onions, please. I hate that strong taste.",
     "This is delicious, I’m going to order it again.",
-    "Can I have the menu, please, I’m ready to choose?"
+    "Can I have the menu, please, I’m ready to choose?",
+    "The concert starts at eight, so come early for seats.",
+    "This song makes me feel happy, not sad, somehow.",
+    "I love the chorus because it’s easy to sing.",
+    "I’m going to the show tonight, and I’m super excited.",
+    "The DJ played my favorite song, and I screamed."
   ]
 }
