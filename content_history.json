@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-09T12:46:04.414908",
-      "category": "Health & Body",
-      "num_phrases": 5,
-      "phrases": [
-        "My stomach feels upset, and I feel like throwing up.",
-        "I’m not hungry, but I’ll drink some tea.",
-        "I think I’m getting sick, so I’ll rest.",
-        "I have a toothache, and I need a dentist!",
-        "My back hurts, so I’m not standing up yet."
-      ]
-    },
-    {
       "timestamp": "2026-09-09T22:18:28.315003",
       "category": "Numbers & Time",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I understand a little, but I need help too.",
         "Can we do a quick Spanish challenge right now?"
       ]
+    },
+    {
+      "timestamp": "2026-12-19T22:48:19.184019",
+      "category": "House & Home",
+      "num_phrases": 5,
+      "phrases": [
+        "I need a towel, please, for my hands.",
+        "Can I leave my shoes here, please?",
+        "This kitchen is small, but it feels cozy.",
+        "I’m looking for the thermostat. Where is it?",
+        "The Wi-Fi is slow, and I need it now."
+      ]
     }
   ],
   "used_phrases": [
-    "Go straight, and turn left at the second street.",
-    "The bus stop is near, so keep walking.",
-    "Please show me on your map, right here.",
-    "Stop there, and I’ll catch up to you.",
-    "Follow me, and don’t worry, it’s easy.",
     "This jacket looks great on me, seriously.",
     "I need new shoes because my old ones hurt.",
     "Do you like my shirt color? I chose it myself.",
@@ -4399,6 +4394,11 @@
     "Slow down, please. I’m trying to catch everything.",
     "What does this mean? Tell me in simple words.",
     "I understand a little, but I need help too.",
-    "Can we do a quick Spanish challenge right now?"
+    "Can we do a quick Spanish challenge right now?",
+    "I need a towel, please, for my hands.",
+    "Can I leave my shoes here, please?",
+    "This kitchen is small, but it feels cozy.",
+    "I’m looking for the thermostat. Where is it?",
+    "The Wi-Fi is slow, and I need it now."
   ]
 }
