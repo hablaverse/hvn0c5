@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-09T22:18:28.315003",
-      "category": "Numbers & Time",
-      "num_phrases": 5,
-      "phrases": [
-        "I’m late, so I’ll meet you at seven.",
-        "It’s one o’clock, so we should start now.",
-        "I have two tickets, and I want to share one.",
-        "Give me three minutes, and I’ll be ready.",
-        "Today is the 5th, so bring your calendar!"
-      ]
-    },
-    {
       "timestamp": "2026-09-10T12:44:17.902891",
       "category": "Travel Essentials",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I’m looking for the thermostat. Where is it?",
         "The Wi-Fi is slow, and I need it now."
       ]
+    },
+    {
+      "timestamp": "2026-12-20T14:06:22.369417",
+      "category": "Emotions & Feelings",
+      "num_phrases": 5,
+      "phrases": [
+        "I’m nervous, but I can do this—let’s go!",
+        "I feel homesick, and I miss my family today.",
+        "I’m really embarrassed—please don’t laugh.",
+        "I’m proud of you, and your Spanish is improving!",
+        "I’m stressed, so I need a quiet moment."
+      ]
     }
   ],
   "used_phrases": [
-    "This jacket looks great on me, seriously.",
-    "I need new shoes because my old ones hurt.",
-    "Do you like my shirt color? I chose it myself.",
-    "My hair is messy, so I need a quick fix.",
-    "These sunglasses make me look cooler, instantly.",
     "I love red, it looks so powerful.",
     "My phone is blue, and it matches everything.",
     "Green feels fresh, like new leaves after rain.",
@@ -4399,6 +4394,11 @@
     "Can I leave my shoes here, please?",
     "This kitchen is small, but it feels cozy.",
     "I’m looking for the thermostat. Where is it?",
-    "The Wi-Fi is slow, and I need it now."
+    "The Wi-Fi is slow, and I need it now.",
+    "I’m nervous, but I can do this—let’s go!",
+    "I feel homesick, and I miss my family today.",
+    "I’m really embarrassed—please don’t laugh.",
+    "I’m proud of you, and your Spanish is improving!",
+    "I’m stressed, so I need a quiet moment."
   ]
 }
