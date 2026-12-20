@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-10T12:44:17.902891",
-      "category": "Travel Essentials",
-      "num_phrases": 5,
-      "phrases": [
-        "I need a charger, and I’m desperate.",
-        "Is there free Wi-Fi in this area?",
-        "Can I pay by card, please?",
-        "One coffee, no sugar, please.",
-        "What time does the bus leave?"
-      ]
-    },
-    {
       "timestamp": "2026-09-10T17:30:53.263028",
       "category": "Weather",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I’m proud of you, and your Spanish is improving!",
         "I’m stressed, so I need a quiet moment."
       ]
+    },
+    {
+      "timestamp": "2026-12-20T23:06:07.503380",
+      "category": "Music & Entertainment",
+      "num_phrases": 5,
+      "phrases": [
+        "I can't stop dancing when this beat kicks in.",
+        "The singer sounds amazing live, for real.",
+        "I missed the last song, can you rewind?",
+        "Is this song on Spotify? I need it today.",
+        "Can we turn it up? This part is fire."
+      ]
     }
   ],
   "used_phrases": [
-    "I love red, it looks so powerful.",
-    "My phone is blue, and it matches everything.",
-    "Green feels fresh, like new leaves after rain.",
-    "That yellow shirt makes me happy instantly.",
-    "Black is classic, and it never goes out.",
     "I feel nervous before big meetings, but I can do it.",
     "I’m so happy you replied to my message.",
     "I’m tired, so I need a quiet night at home.",
@@ -4399,6 +4394,11 @@
     "I feel homesick, and I miss my family today.",
     "I’m really embarrassed—please don’t laugh.",
     "I’m proud of you, and your Spanish is improving!",
-    "I’m stressed, so I need a quiet moment."
+    "I’m stressed, so I need a quiet moment.",
+    "I can't stop dancing when this beat kicks in.",
+    "The singer sounds amazing live, for real.",
+    "I missed the last song, can you rewind?",
+    "Is this song on Spotify? I need it today.",
+    "Can we turn it up? This part is fire."
   ]
 }
