@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-10T17:30:53.263028",
-      "category": "Weather",
-      "num_phrases": 5,
-      "phrases": [
-        "It’s hot today, so I’m staying inside.",
-        "I hate rain, it ruins my plans.",
-        "The wind is crazy today, my hair is wild!",
-        "There’s fog here, I can’t see far.",
-        "The sky looks clear, maybe we can go out."
-      ]
-    },
-    {
       "timestamp": "2026-09-10T22:17:47.888304",
       "category": "Music & Entertainment",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "Is this song on Spotify? I need it today.",
         "Can we turn it up? This part is fire."
       ]
+    },
+    {
+      "timestamp": "2026-12-21T17:38:08.015347",
+      "category": "Food & Dining",
+      "num_phrases": 5,
+      "phrases": [
+        "Do you have vegetarian pizza, not cheese only?",
+        "Can I get it to go, please?",
+        "This is too spicy, please make it mild.",
+        "I’m hungry, can I get the menu now?",
+        "No onions, please, I really hate them."
+      ]
     }
   ],
   "used_phrases": [
-    "I feel nervous before big meetings, but I can do it.",
-    "I’m so happy you replied to my message.",
-    "I’m tired, so I need a quiet night at home.",
-    "I feel stressed when my phone keeps buzzing nonstop.",
-    "I’m scared of the dark, so I keep a light on.",
     "I’m broke right now, but I’ll figure it out today.",
     "I don’t have cash, do you take card?",
     "That price is too high; I’ll think about it.",
@@ -4399,6 +4394,11 @@
     "The singer sounds amazing live, for real.",
     "I missed the last song, can you rewind?",
     "Is this song on Spotify? I need it today.",
-    "Can we turn it up? This part is fire."
+    "Can we turn it up? This part is fire.",
+    "Do you have vegetarian pizza, not cheese only?",
+    "Can I get it to go, please?",
+    "This is too spicy, please make it mild.",
+    "I’m hungry, can I get the menu now?",
+    "No onions, please, I really hate them."
   ]
 }
