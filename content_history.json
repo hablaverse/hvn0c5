@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-11T17:33:47.603146",
-      "category": "Weather",
-      "num_phrases": 5,
-      "phrases": [
-        "The sun is out, and I’m going to the park.",
-        "It’s really cold, so wear a warm jacket.",
-        "The air feels humid, and I’m sweating already.",
-        "There is thunder, so turn off the TV.",
-        "Is it going to rain tomorrow? I need plans."
-      ]
-    },
-    {
       "timestamp": "2026-09-11T22:17:34.252212",
       "category": "Animals",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I joined a book club; reading feels way more exciting now.",
         "I take photos of street art; it makes my feed pop."
       ]
+    },
+    {
+      "timestamp": "2026-12-23T15:32:44.739196",
+      "category": "Slang & Informal",
+      "num_phrases": 5,
+      "phrases": [
+        "I’m broke today, but I’ll still hang out with you.",
+        "That’s cool, but I don’t get it at all.",
+        "I’m down to go, what time should we meet?",
+        "That guy is all talk; he never does anything.",
+        "I’m too tired; I’m calling it a night."
+      ]
     }
   ],
   "used_phrases": [
-    "Where is the nearest ATM? I need cash now.",
-    "Where is the bus stop for the city center?",
-    "I have a reservation for two people at seven.",
-    "Can I get water without gas, please?",
-    "Is Wi-Fi free here? I need it for maps.",
     "Good morning! Today feels like a fun new start.",
     "Hello! How’s your day going, friend?",
     "Good afternoon! Let’s grab something quick to eat.",
@@ -4399,6 +4394,11 @@
     "I’m obsessed with hiking; the views are totally worth it.",
     "I practice salsa dancing every weekend; it’s pure fun.",
     "I joined a book club; reading feels way more exciting now.",
-    "I take photos of street art; it makes my feed pop."
+    "I take photos of street art; it makes my feed pop.",
+    "I’m broke today, but I’ll still hang out with you.",
+    "That’s cool, but I don’t get it at all.",
+    "I’m down to go, what time should we meet?",
+    "That guy is all talk; he never does anything.",
+    "I’m too tired; I’m calling it a night."
   ]
 }
