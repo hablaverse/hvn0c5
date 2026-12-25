@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-13T17:18:33.972290",
-      "category": "Education & Learning",
-      "num_phrases": 5,
-      "phrases": [
-        "I study Spanish every day, and I still mess up.",
-        "Can you speak slower, please? My brain needs time.",
-        "I know this word, but I forget it right away.",
-        "I’m learning Spanish, so I’ll make mistakes on purpose.",
-        "Teacher, explain it again, and I promise I listen."
-      ]
-    },
-    {
       "timestamp": "2026-09-13T22:09:16.502209",
       "category": "House & Home",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I’ll handle the emails after the meeting.",
         "Let’s align our plan for this week."
       ]
+    },
+    {
+      "timestamp": "2026-12-25T15:30:09.950838",
+      "category": "Numbers & Time",
+      "num_phrases": 5,
+      "phrases": [
+        "What time is it right now, in Spanish please?",
+        "It’s ten in the morning, and I’m ready.",
+        "I have class at seven, not at six.",
+        "My number is five hundred twenty-seven, call me.",
+        "The address is number twelve, across from the park."
+      ]
     }
   ],
   "used_phrases": [
-    "I need directions to the train station, please.",
-    "Is there a platform number for this train?",
-    "Does this bus stop near the museum?",
-    "I want to buy a day pass for transport.",
-    "Where can I store my luggage safely?",
     "Can we move this meeting to tomorrow, please?",
     "I will send the invoice today, not later.",
     "I’m not sure yet, but I’ll confirm by noon.",
@@ -4399,6 +4394,11 @@
     "I need this invoice today, not tomorrow.",
     "What’s the deadline for the presentation?",
     "I’ll handle the emails after the meeting.",
-    "Let’s align our plan for this week."
+    "Let’s align our plan for this week.",
+    "What time is it right now, in Spanish please?",
+    "It’s ten in the morning, and I’m ready.",
+    "I have class at seven, not at six.",
+    "My number is five hundred twenty-seven, call me.",
+    "The address is number twelve, across from the park."
   ]
 }
