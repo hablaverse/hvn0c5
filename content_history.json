@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-14T14:46:35.005617",
-      "category": "Emergency Situations",
-      "num_phrases": 5,
-      "phrases": [
-        "Call 911 right now; I feel dizzy and weak.",
-        "I swallowed something. Please call poison control.",
-        "I burned my hand. Put it under cool water!",
-        "Stop the bleeding! Press here with a clean cloth.",
-        "I think I broke my arm. Don’t move me, please."
-      ]
-    },
-    {
       "timestamp": "2026-09-14T22:59:13.298723",
       "category": "Common Phrases",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "I forgot my password, and now I feel locked out.",
         "I need to update the app, it keeps asking."
       ]
+    },
+    {
+      "timestamp": "2026-12-26T14:42:29.278847",
+      "category": "Colors & Descriptions",
+      "num_phrases": 5,
+      "phrases": [
+        "My favorite color is blue, it feels calm.",
+        "That shirt is red, and it looks amazing on you.",
+        "Your eyes are green, like cute little emeralds.",
+        "This dress is black, and it makes you look powerful.",
+        "The walls are white, but your smile is the real light."
+      ]
     }
   ],
   "used_phrases": [
-    "Can I pay by card, please, not cash?",
-    "Is breakfast included in the price?",
-    "What time is check-out, exactly?",
-    "This shirt is too big for me.",
-    "My shoes feel tight, so I need new ones.",
     "Do you have this in black, not white?",
     "I love your jacket, it looks super cool.",
     "This dress is perfect for tonight.",
@@ -4399,6 +4394,11 @@
     "I turned off data so my phone stops eating money.",
     "My phone is buffering again, so I’m taking a break.",
     "I forgot my password, and now I feel locked out.",
-    "I need to update the app, it keeps asking."
+    "I need to update the app, it keeps asking.",
+    "My favorite color is blue, it feels calm.",
+    "That shirt is red, and it looks amazing on you.",
+    "Your eyes are green, like cute little emeralds.",
+    "This dress is black, and it makes you look powerful.",
+    "The walls are white, but your smile is the real light."
   ]
 }
