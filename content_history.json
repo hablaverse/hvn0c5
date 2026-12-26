@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-14T22:59:13.298723",
-      "category": "Common Phrases",
-      "num_phrases": 5,
-      "phrases": [
-        "Do you have any water? I feel thirsty right now.",
-        "I’m hungry. Let’s eat something fast, please.",
-        "I’m sorry, I didn’t understand you. Can you repeat?",
-        "That’s delicious! I’m going to order the same thing.",
-        "I don’t understand. Can you say it in simple Spanish?"
-      ]
-    },
-    {
       "timestamp": "2026-09-15T13:10:49.365156",
       "category": "Animals",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "This dress is black, and it makes you look powerful.",
         "The walls are white, but your smile is the real light."
       ]
+    },
+    {
+      "timestamp": "2026-12-26T23:25:06.419573",
+      "category": "House & Home",
+      "num_phrases": 5,
+      "phrases": [
+        "I love this couch, it’s so comfy, honestly.",
+        "The kitchen smells amazing, like fresh bread today.",
+        "Turn off the lights, I don’t need them right now.",
+        "This room is tiny, but it feels so cozy.",
+        "Can I open the window? It’s too hot in here."
+      ]
     }
   ],
   "used_phrases": [
-    "Do you have this in black, not white?",
-    "I love your jacket, it looks super cool.",
-    "This dress is perfect for tonight.",
-    "I have two tickets for tonight’s show.",
-    "My phone number is seven-eight-nine-four.",
     "I’m late by five minutes, sorry!",
     "It’s three o’clock, and I need to go.",
     "I wake up at six every morning.",
@@ -4399,6 +4394,11 @@
     "That shirt is red, and it looks amazing on you.",
     "Your eyes are green, like cute little emeralds.",
     "This dress is black, and it makes you look powerful.",
-    "The walls are white, but your smile is the real light."
+    "The walls are white, but your smile is the real light.",
+    "I love this couch, it’s so comfy, honestly.",
+    "The kitchen smells amazing, like fresh bread today.",
+    "Turn off the lights, I don’t need them right now.",
+    "This room is tiny, but it feels so cozy.",
+    "Can I open the window? It’s too hot in here."
   ]
 }
