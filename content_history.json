@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-15T17:57:27.890585",
-      "category": "Education & Learning",
-      "num_phrases": 5,
-      "phrases": [
-        "I don’t get it, speak slower, please.",
-        "What does this mean in English?",
-        "How much is this? I’m not sure.",
-        "I’m lost. Can you show me on this map?",
-        "Thanks! That was super helpful."
-      ]
-    },
-    {
       "timestamp": "2026-09-15T22:44:30.206064",
       "category": "Slang & Informal",
       "num_phrases": 5,
@@ -2397,12 +2385,19 @@
         "Please share the meeting link in this chat.",
         "I can’t access the file; the system says error."
       ]
+    },
+    {
+      "timestamp": "2026-12-27T23:30:58.997133",
+      "category": "Food & Dining",
+      "num_phrases": 3,
+      "phrases": [
+        "Is there vegetarian food here?",
+        "Can we get the check, please?",
+        "How much is the dessert today?"
+      ]
     }
   ],
   "used_phrases": [
-    "Where is the bathroom, please? I really need it.",
-    "Do you have Wi-Fi that actually works here?",
-    "How much is this, and is it negotiable?",
     "I feel nervous before interviews, but I stay calm.",
     "I’m excited for the trip, and I can’t wait!",
     "I feel relaxed here, like everything is easy.",
@@ -4399,6 +4394,9 @@
     "I’m in a meeting, please call me after 3.",
     "I need a quick update on the project.",
     "Please share the meeting link in this chat.",
-    "I can’t access the file; the system says error."
+    "I can’t access the file; the system says error.",
+    "Is there vegetarian food here?",
+    "Can we get the check, please?",
+    "How much is the dessert today?"
   ]
 }
