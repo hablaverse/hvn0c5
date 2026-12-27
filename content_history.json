@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-15T13:10:49.365156",
-      "category": "Animals",
-      "num_phrases": 5,
-      "phrases": [
-        "Cats hate water, but my cat loves it!",
-        "Dogs hear tiny sounds, so they watch everything.",
-        "I taught my parrot one word, and now he copies me!",
-        "Rabbits are fast, and they can hide in seconds.",
-        "Turtles move slow, but they never stop."
-      ]
-    },
-    {
       "timestamp": "2026-09-15T17:57:27.890585",
       "category": "Education & Learning",
       "num_phrases": 5,
@@ -2397,14 +2385,21 @@
         "This room is tiny, but it feels so cozy.",
         "Can I open the window? It’s too hot in here."
       ]
+    },
+    {
+      "timestamp": "2026-12-27T15:06:10.908402",
+      "category": "Work & Business",
+      "num_phrases": 5,
+      "phrases": [
+        "Can you send the invoice to my email today?",
+        "I’m in a meeting, please call me after 3.",
+        "I need a quick update on the project.",
+        "Please share the meeting link in this chat.",
+        "I can’t access the file; the system says error."
+      ]
     }
   ],
   "used_phrases": [
-    "I’m late by five minutes, sorry!",
-    "It’s three o’clock, and I need to go.",
-    "I wake up at six every morning.",
-    "I’m thirsty, can I get water, please?",
-    "Can I drink tap water here?",
     "Where is the bathroom, please? I really need it.",
     "Do you have Wi-Fi that actually works here?",
     "How much is this, and is it negotiable?",
@@ -4399,6 +4394,11 @@
     "The kitchen smells amazing, like fresh bread today.",
     "Turn off the lights, I don’t need them right now.",
     "This room is tiny, but it feels so cozy.",
-    "Can I open the window? It’s too hot in here."
+    "Can I open the window? It’s too hot in here.",
+    "Can you send the invoice to my email today?",
+    "I’m in a meeting, please call me after 3.",
+    "I need a quick update on the project.",
+    "Please share the meeting link in this chat.",
+    "I can’t access the file; the system says error."
   ]
 }
