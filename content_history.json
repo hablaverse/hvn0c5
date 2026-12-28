@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-15T22:44:30.206064",
-      "category": "Slang & Informal",
-      "num_phrases": 5,
-      "phrases": [
-        "Dude, that coffee is super strong, I love it!",
-        "I’m down to meet your friends tonight, no problem!",
-        "Hold on, I’ll grab cash real quick, okay?",
-        "That place is packed; let’s try another street!",
-        "I’m skint right now, can we do something free?"
-      ]
-    },
-    {
       "timestamp": "2026-09-16T13:11:23.350961",
       "category": "Fashion & Appearance",
       "num_phrases": 5,
@@ -2395,14 +2383,21 @@
         "Can we get the check, please?",
         "How much is the dessert today?"
       ]
+    },
+    {
+      "timestamp": "2026-12-28T18:37:18.436522",
+      "category": "Numbers & Time",
+      "num_phrases": 5,
+      "phrases": [
+        "I’m meeting you at 3:00, not 3:30, okay?",
+        "It’s 7 p.m., and I’m finally off work.",
+        "I wake up at 6 every day, like clockwork.",
+        "Wait, it starts at 9, not 8—promise me.",
+        "Today is Friday; can we meet this evening?"
+      ]
     }
   ],
   "used_phrases": [
-    "I feel nervous before interviews, but I stay calm.",
-    "I’m excited for the trip, and I can’t wait!",
-    "I feel relaxed here, like everything is easy.",
-    "I’m a little sad today, but I’ll be okay.",
-    "I’m really angry, so I need a quiet minute.",
     "Go straight, then turn left at the big park.",
     "Is there a pharmacy near here, please?",
     "The bus stop is behind the supermarket.",
@@ -4397,6 +4392,11 @@
     "I can’t access the file; the system says error.",
     "Is there vegetarian food here?",
     "Can we get the check, please?",
-    "How much is the dessert today?"
+    "How much is the dessert today?",
+    "I’m meeting you at 3:00, not 3:30, okay?",
+    "It’s 7 p.m., and I’m finally off work.",
+    "I wake up at 6 every day, like clockwork.",
+    "Wait, it starts at 9, not 8—promise me.",
+    "Today is Friday; can we meet this evening?"
   ]
 }
