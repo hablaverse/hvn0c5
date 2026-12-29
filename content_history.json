@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-16T18:00:44.298076",
-      "category": "Money & Finance",
-      "num_phrases": 5,
-      "phrases": [
-        "I paid cash, but I need a receipt, please.",
-        "Don’t pay by card; ask for cash back first.",
-        "I’m over budget; I’ll skip dessert tonight.",
-        "That price is too high; I can’t afford it.",
-        "I bought it on sale, not full price."
-      ]
-    },
-    {
       "timestamp": "2026-09-16T22:41:13.760138",
       "category": "Food & Dining",
       "num_phrases": 5,
@@ -2395,14 +2383,21 @@
         "I’m just looking, I don’t need help.",
         "Can I try this on here?"
       ]
+    },
+    {
+      "timestamp": "2026-12-29T16:15:18.826610",
+      "category": "Romantic Phrases",
+      "num_phrases": 5,
+      "phrases": [
+        "I think you’re amazing, and I want to know you better.",
+        "Your smile makes my day feel lighter.",
+        "I really like you, and I’m not playing games.",
+        "I miss you, even when we just talked.",
+        "Come here and let me kiss you, please."
+      ]
     }
   ],
   "used_phrases": [
-    "My password is wrong, so the app won’t open.",
-    "Please turn on Wi-Fi, because my signal is terrible.",
-    "I can’t log in, even though I know my email.",
-    "Wait, I accidentally shared my photo with everyone.",
-    "The website is slow, so I’m switching to another.",
     "I really like you, and I mean it.",
     "Can I hold your hand, please?",
     "Your laugh is my favorite sound in the world.",
@@ -4397,6 +4392,11 @@
     "Do you have it in black, not brown?",
     "Where is the restroom, please?",
     "I’m just looking, I don’t need help.",
-    "Can I try this on here?"
+    "Can I try this on here?",
+    "I think you’re amazing, and I want to know you better.",
+    "Your smile makes my day feel lighter.",
+    "I really like you, and I’m not playing games.",
+    "I miss you, even when we just talked.",
+    "Come here and let me kiss you, please."
   ]
 }
