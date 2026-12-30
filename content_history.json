@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-17T13:05:18.457444",
-      "category": "Colors & Descriptions",
-      "num_phrases": 5,
-      "phrases": [
-        "Your pen is blue, like my favorite denim jacket.",
-        "This apple is red, and it smells so sweet!",
-        "The sky is green today, I can’t believe it!",
-        "My T-shirt is black, and it hides stains well.",
-        "That wall is white, and it makes the room brighter."
-      ]
-    },
-    {
       "timestamp": "2026-09-17T17:58:17.111876",
       "category": "Health & Body",
       "num_phrases": 5,
@@ -2395,14 +2383,21 @@
         "My card is not working, can you help me?",
         "Do you have a small pharmacy near here?"
       ]
+    },
+    {
+      "timestamp": "2026-12-30T15:48:31.103499",
+      "category": "Family & Relationships",
+      "num_phrases": 5,
+      "phrases": [
+        "My mom says I’m the boss at everything.",
+        "Dad, don’t worry, I’ll handle the problem.",
+        "My sister steals my snacks, and I forgive her.",
+        "Please text me when you arrive, promise me.",
+        "I’m not mad, I just need a hug."
+      ]
     }
   ],
   "used_phrases": [
-    "I messed up again, and now I look so dumb.",
-    "That’s a great deal, no joke, I’m buying it.",
-    "I’m broke today, so I can’t go out.",
-    "Don’t worry, it’s fine, we’ll fix it.",
-    "That movie was wild, I couldn’t stop watching.",
     "Dogs are my best friends, always.",
     "I love cats, but they are picky.",
     "My parrot talks all day, nonstop.",
@@ -4397,6 +4392,11 @@
     "Do you have free Wi-Fi in this hotel?",
     "What time is check-out, and where do I go?",
     "My card is not working, can you help me?",
-    "Do you have a small pharmacy near here?"
+    "Do you have a small pharmacy near here?",
+    "My mom says I’m the boss at everything.",
+    "Dad, don’t worry, I’ll handle the problem.",
+    "My sister steals my snacks, and I forgive her.",
+    "Please text me when you arrive, promise me.",
+    "I’m not mad, I just need a hug."
   ]
 }
