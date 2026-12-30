@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-16T22:41:13.760138",
-      "category": "Food & Dining",
-      "num_phrases": 5,
-      "phrases": [
-        "Can I get a table for two, please?",
-        "I’m not hungry, just water for now, please.",
-        "No thanks, I don’t want any sauce.",
-        "Can you bring the menu, please?",
-        "Can I get it without onions?"
-      ]
-    },
-    {
       "timestamp": "2026-09-17T13:05:18.457444",
       "category": "Colors & Descriptions",
       "num_phrases": 5,
@@ -2395,14 +2383,21 @@
         "I miss you, even when we just talked.",
         "Come here and let me kiss you, please."
       ]
+    },
+    {
+      "timestamp": "2026-12-30T01:12:49.948296",
+      "category": "Travel Essentials",
+      "num_phrases": 5,
+      "phrases": [
+        "Where can I buy a power adapter here?",
+        "Do you have free Wi-Fi in this hotel?",
+        "What time is check-out, and where do I go?",
+        "My card is not working, can you help me?",
+        "Do you have a small pharmacy near here?"
+      ]
     }
   ],
   "used_phrases": [
-    "I really like you, and I mean it.",
-    "Can I hold your hand, please?",
-    "Your laugh is my favorite sound in the world.",
-    "I miss you already, even if you just left.",
-    "Stay with me a little longer, okay?",
     "I messed up again, and now I look so dumb.",
     "That’s a great deal, no joke, I’m buying it.",
     "I’m broke today, so I can’t go out.",
@@ -4397,6 +4392,11 @@
     "Your smile makes my day feel lighter.",
     "I really like you, and I’m not playing games.",
     "I miss you, even when we just talked.",
-    "Come here and let me kiss you, please."
+    "Come here and let me kiss you, please.",
+    "Where can I buy a power adapter here?",
+    "Do you have free Wi-Fi in this hotel?",
+    "What time is check-out, and where do I go?",
+    "My card is not working, can you help me?",
+    "Do you have a small pharmacy near here?"
   ]
 }
