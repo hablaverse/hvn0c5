@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-17T22:42:14.911954",
-      "category": "Daily Greetings",
-      "num_phrases": 5,
-      "phrases": [
-        "Good morning! Today starts with a big smile.",
-        "Hi, how are you? I’m asking because you look amazing!",
-        "Hello! Nice to meet you, and yes, I’m nervous.",
-        "Good afternoon! Are you having a great day?",
-        "Good evening! Let’s talk, because I love your energy."
-      ]
-    },
-    {
       "timestamp": "2026-09-18T12:45:32.123823",
       "category": "Weather",
       "num_phrases": 5,
@@ -2395,14 +2383,21 @@
         "I can read it, but I can’t say it yet.",
         "I’m practicing today, so please speak slowly with me."
       ]
+    },
+    {
+      "timestamp": "2026-12-31T16:00:37.194901",
+      "category": "Family & Relationships",
+      "num_phrases": 5,
+      "phrases": [
+        "My brother borrowed my hoodie and didn’t return it.",
+        "My sister always shares her snacks with me.",
+        "I call my grandparents every Sunday.",
+        "I’m bringing salad to the family dinner tonight.",
+        "Don’t worry, we’ll handle it as a family."
+      ]
     }
   ],
   "used_phrases": [
-    "I’m hungry, can I get a menu, please?",
-    "Do you have tacos with chicken?",
-    "One water, no ice, please. I hate melted ice!",
-    "No spicy food, please. My mouth is already burning!",
-    "I’m allergic to peanuts, so no peanut sauce.",
     "You look amazing tonight, and I’m totally serious.",
     "I can’t stop smiling since you texted me.",
     "I think about you when I’m walking home.",
@@ -4397,6 +4392,11 @@
     "Can you say that again, slowly, please?",
     "I don’t understand. Can we speak in simpler Spanish?",
     "I can read it, but I can’t say it yet.",
-    "I’m practicing today, so please speak slowly with me."
+    "I’m practicing today, so please speak slowly with me.",
+    "My brother borrowed my hoodie and didn’t return it.",
+    "My sister always shares her snacks with me.",
+    "I call my grandparents every Sunday.",
+    "I’m bringing salad to the family dinner tonight.",
+    "Don’t worry, we’ll handle it as a family."
   ]
 }
