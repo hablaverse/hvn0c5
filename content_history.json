@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-17T17:58:17.111876",
-      "category": "Health & Body",
-      "num_phrases": 5,
-      "phrases": [
-        "I burned my tongue on hot pizza, it hurts!",
-        "I have a headache, and it won’t go away.",
-        "My back hurts after sitting all day.",
-        "I’m thirsty, can I have cold water please?",
-        "I’m a little sick, I feel weak today."
-      ]
-    },
-    {
       "timestamp": "2026-09-17T22:42:14.911954",
       "category": "Daily Greetings",
       "num_phrases": 5,
@@ -2395,14 +2383,21 @@
         "Please text me when you arrive, promise me.",
         "I’m not mad, I just need a hug."
       ]
+    },
+    {
+      "timestamp": "2026-12-31T00:54:30.136139",
+      "category": "Education & Learning",
+      "num_phrases": 5,
+      "phrases": [
+        "I learn Spanish best with short videos and clear captions.",
+        "Can you say that again, slowly, please?",
+        "I don’t understand. Can we speak in simpler Spanish?",
+        "I can read it, but I can’t say it yet.",
+        "I’m practicing today, so please speak slowly with me."
+      ]
     }
   ],
   "used_phrases": [
-    "Dogs are my best friends, always.",
-    "I love cats, but they are picky.",
-    "My parrot talks all day, nonstop.",
-    "I’m afraid of snakes, even small ones.",
-    "Turtles are slow, but they look tough.",
     "I’m hungry, can I get a menu, please?",
     "Do you have tacos with chicken?",
     "One water, no ice, please. I hate melted ice!",
@@ -4397,6 +4392,11 @@
     "Dad, don’t worry, I’ll handle the problem.",
     "My sister steals my snacks, and I forgive her.",
     "Please text me when you arrive, promise me.",
-    "I’m not mad, I just need a hug."
+    "I’m not mad, I just need a hug.",
+    "I learn Spanish best with short videos and clear captions.",
+    "Can you say that again, slowly, please?",
+    "I don’t understand. Can we speak in simpler Spanish?",
+    "I can read it, but I can’t say it yet.",
+    "I’m practicing today, so please speak slowly with me."
   ]
 }
