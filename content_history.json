@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-18T17:31:28.035425",
-      "category": "Animals",
-      "num_phrases": 5,
-      "phrases": [
-        "My cat hates baths, so I avoid them.",
-        "I love dogs, because they follow me everywhere.",
-        "That bird is singing like it owns the street.",
-        "I’m afraid of snakes, they look too real.",
-        "My fish is quiet, but it loves my tank light."
-      ]
-    },
-    {
       "timestamp": "2026-09-18T22:20:26.211472",
       "category": "Food & Dining",
       "num_phrases": 5,
@@ -2395,14 +2383,21 @@
         "Good evening! Did you survive today?",
         "Hey! What’s up? Tell me the good news."
       ]
+    },
+    {
+      "timestamp": "2027-01-01T16:24:21.471673",
+      "category": "Directions",
+      "num_phrases": 5,
+      "phrases": [
+        "Go to the bus stop, and wait for the blue bus.",
+        "Take the first left, then the second right.",
+        "Cross the street at the traffic lights.",
+        "The restroom is behind the store, on your left.",
+        "Start here, then turn around and walk back."
+      ]
     }
   ],
   "used_phrases": [
-    "My Wi-Fi is acting weird again, and I hate it.",
-    "Can you share the password, please? I’m stuck.",
-    "My phone is at one percent, please help!",
-    "I clicked the wrong link, and now I’m lost.",
-    "This app keeps freezing, so I’m deleting it.",
     "I have a headache, so please keep the noise down.",
     "I’m thirsty, and this water tastes like lemon, wow!",
     "I’m feeling tired, but coffee helps me a lot.",
@@ -4397,6 +4392,11 @@
     "Hello! How’s your day going so far?",
     "Good afternoon! I hope the sun is behaving.",
     "Good evening! Did you survive today?",
-    "Hey! What’s up? Tell me the good news."
+    "Hey! What’s up? Tell me the good news.",
+    "Go to the bus stop, and wait for the blue bus.",
+    "Take the first left, then the second right.",
+    "Cross the street at the traffic lights.",
+    "The restroom is behind the store, on your left.",
+    "Start here, then turn around and walk back."
   ]
 }
