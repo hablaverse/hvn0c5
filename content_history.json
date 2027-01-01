@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-18T12:45:32.123823",
-      "category": "Weather",
-      "num_phrases": 5,
-      "phrases": [
-        "The weather is hot, and my ice cream is melting.",
-        "Is it windy outside, or is it just me?",
-        "It’s cloudy, and the sky looks ready to cry.",
-        "How cold is it today? My hands are freezing.",
-        "There’s thunder, so stay inside for a minute."
-      ]
-    },
-    {
       "timestamp": "2026-09-18T17:31:28.035425",
       "category": "Animals",
       "num_phrases": 5,
@@ -2395,14 +2383,21 @@
         "I’m bringing salad to the family dinner tonight.",
         "Don’t worry, we’ll handle it as a family."
       ]
+    },
+    {
+      "timestamp": "2027-01-01T01:13:41.874399",
+      "category": "Daily Greetings",
+      "num_phrases": 5,
+      "phrases": [
+        "Good morning! You look awake today.",
+        "Hello! How’s your day going so far?",
+        "Good afternoon! I hope the sun is behaving.",
+        "Good evening! Did you survive today?",
+        "Hey! What’s up? Tell me the good news."
+      ]
     }
   ],
   "used_phrases": [
-    "You look amazing tonight, and I’m totally serious.",
-    "I can’t stop smiling since you texted me.",
-    "I think about you when I’m walking home.",
-    "My heart goes fast when you say my name.",
-    "I’m not good at flirting, but you make it easy.",
     "My Wi-Fi is acting weird again, and I hate it.",
     "Can you share the password, please? I’m stuck.",
     "My phone is at one percent, please help!",
@@ -4397,6 +4392,11 @@
     "My sister always shares her snacks with me.",
     "I call my grandparents every Sunday.",
     "I’m bringing salad to the family dinner tonight.",
-    "Don’t worry, we’ll handle it as a family."
+    "Don’t worry, we’ll handle it as a family.",
+    "Good morning! You look awake today.",
+    "Hello! How’s your day going so far?",
+    "Good afternoon! I hope the sun is behaving.",
+    "Good evening! Did you survive today?",
+    "Hey! What’s up? Tell me the good news."
   ]
 }
