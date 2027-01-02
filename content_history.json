@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-09-18T22:20:26.211472",
-      "category": "Food & Dining",
-      "num_phrases": 5,
-      "phrases": [
-        "Is the menu in English?",
-        "I’ll take the chicken, with rice, please.",
-        "Do you have vegetarian options?",
-        "Can I pay with card here?",
-        "Can I have the bill, please?"
-      ]
-    },
-    {
       "timestamp": "2026-09-19T12:18:50.649589",
       "category": "Shopping",
       "num_phrases": 5,
@@ -2395,14 +2383,21 @@
         "The restroom is behind the store, on your left.",
         "Start here, then turn around and walk back."
       ]
+    },
+    {
+      "timestamp": "2027-01-02T01:05:40.349508",
+      "category": "Romantic Phrases",
+      "num_phrases": 5,
+      "phrases": [
+        "I think you’re amazing, and I love talking to you.",
+        "You make me feel calm, like everything is okay.",
+        "I miss you, and I want to see you soon.",
+        "Your smile is my favorite thing about you.",
+        "Can I hold your hand? I feel brave with you."
+      ]
     }
   ],
   "used_phrases": [
-    "I have a headache, so please keep the noise down.",
-    "I’m thirsty, and this water tastes like lemon, wow!",
-    "I’m feeling tired, but coffee helps me a lot.",
-    "I have a fever, so I’m going to rest in bed.",
-    "My back hurts, and I shouldn’t lift that heavy box.",
     "I have a stomachache, and I need to sit down.",
     "My nose is running like crazy today, wow.",
     "I think I’m getting a cold, so I’ll take it easy.",
@@ -4397,6 +4392,11 @@
     "Take the first left, then the second right.",
     "Cross the street at the traffic lights.",
     "The restroom is behind the store, on your left.",
-    "Start here, then turn around and walk back."
+    "Start here, then turn around and walk back.",
+    "I think you’re amazing, and I love talking to you.",
+    "You make me feel calm, like everything is okay.",
+    "I miss you, and I want to see you soon.",
+    "Your smile is my favorite thing about you.",
+    "Can I hold your hand? I feel brave with you."
   ]
 }
